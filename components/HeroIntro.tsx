@@ -20,7 +20,7 @@ export default function HeroIntro() {
           animate={{ opacity: 1, x: 0, filter: "blur(0px)" }}
           transition={{ duration: 1, ease, delay: 0.5 }}
         >
-          Ojochononu Ventures Ltd
+          Ojochonu Ventures Ltd
         </motion.p>
       </div>
 

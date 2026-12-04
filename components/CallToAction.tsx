@@ -116,7 +116,7 @@ export default function CallToAction() {
         {/* Bottom Accent */}
         <Reveal className="mt-20 flex items-center justify-between border-t border-white/20 pt-7">
           <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-white/50">
-            Ojochononu Ventures Limited
+            Ojochonu Ventures Limited
           </p>
 
           <MoveUpRight

@@ -14,7 +14,7 @@ const navigation = [
   {
     label: "Our Company",
     href: "#about",
-    description: "Get to know Ojochononu Ventures.",
+    description: "Get to know Ojochonu Ventures.",
     links: [
       { label: "Who We Are", href: "#about" },
       { label: "Leadership", href: "#leadership" },
@@ -74,11 +74,11 @@ export default function Navbar() {
             href="#home"
             onClick={closeMenus}
             className="relative z-10 flex shrink-0 items-center"
-            aria-label="Ojochononu Ventures home"
+            aria-label="Ojochonu Ventures home"
           >
             <img
               src="/images/logo.png"
-              alt="Ojochononu Ventures Ltd."
+              alt="Ojochonu Ventures Ltd."
               className="h-[54px] w-auto max-w-[190px] object-contain"
             />
           </Link>
@@ -165,7 +165,7 @@ export default function Navbar() {
               >
                 <div className="max-w-md">
                   <p className="mb-4 text-xs font-bold uppercase tracking-[0.25em] text-red-500">
-                    Ojochononu Ventures Ltd.
+                    Ojochonu Ventures Ltd.
                   </p>
                   <h2 className="mb-4 text-3xl font-semibold text-white">
                     {item.label}

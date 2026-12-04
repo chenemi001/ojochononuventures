@@ -68,7 +68,7 @@ export default function WhyChooseUs() {
             <StaggerItem className="mb-7 flex items-center gap-4">
               <AccentLine className="h-[2px] w-12 bg-red-500" />
               <p className="text-xs font-bold uppercase tracking-[0.25em] text-white/60">
-                The Ojochononu Difference
+                The Ojochonu Difference
               </p>
             </StaggerItem>
 

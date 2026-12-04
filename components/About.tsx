@@ -24,7 +24,7 @@ export default function About() {
             <StaggerItem className="mb-7 flex items-center gap-4">
               <AccentLine className="h-[2px] w-12 bg-red-600" />
               <span className="text-xs font-bold uppercase tracking-[0.25em] text-gray-500">
-                About Ojochononu Ventures
+                About Ojochonu Ventures
               </span>
             </StaggerItem>
 
@@ -44,7 +44,7 @@ export default function About() {
             delay={0.25}
             className="max-w-xl text-base leading-8 text-gray-600 lg:justify-self-end"
           >
-            Ojochononu Ventures Limited is a diversified company
+            Ojochonu Ventures Limited is a diversified company
             dedicated to delivering dependable solutions across
             construction, building materials, property management,
             general supply and other essential business sectors.

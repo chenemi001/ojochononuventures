@@ -88,7 +88,7 @@ export default function Footer() {
             <Link href="#home" className="inline-flex items-center">
               <img
                 src="/images/logo.png"
-                alt="Ojochononu Ventures Limited"
+                alt="Ojochonu Ventures Limited"
                 className="h-14 w-auto max-w-[210px] object-contain"
               />
             </Link>
@@ -244,7 +244,7 @@ export default function Footer() {
         <Reveal delay={0.3} className="flex flex-col justify-between gap-6 pt-8 md:flex-row md:items-center">
 
           <p className="text-xs text-white/45">
-            © <CurrentYear /> Ojochononu Ventures Limited.
+            © <CurrentYear /> Ojochonu Ventures Limited.
             All rights reserved.
           </p>
 

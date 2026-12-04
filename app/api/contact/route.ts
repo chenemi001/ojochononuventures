@@ -85,7 +85,7 @@ export async function POST(request: Request) {
   const html = `
     <div style="font-family:Arial,sans-serif;max-width:600px;color:#101820">
       <h2 style="margin:0 0 4px">New website enquiry</h2>
-      <p style="margin:0 0 20px;color:#666">Sent from the Ojochononu Ventures contact form</p>
+      <p style="margin:0 0 20px;color:#666">Sent from the Ojochonu Ventures contact form</p>
       <table style="border-collapse:collapse;width:100%">
         ${rows
           .map(
@@ -107,7 +107,7 @@ export async function POST(request: Request) {
 
   try {
     await transporter.sendMail({
-      from: `"Ojochononu Ventures Website" <${user}>`,
+      from: `"Ojochonu Ventures Website" <${user}>`,
       to: RECIPIENT,
       replyTo: { name, address: email },
       subject: `Website Enquiry – ${service} – ${name}`,

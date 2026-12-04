@@ -198,7 +198,7 @@ export default function Contact() {
 
             <div className="mt-14 border-t border-white/15 pt-7">
               <p className="text-xs font-bold uppercase tracking-widest text-white/45">
-                Ojochononu Ventures Limited
+                Ojochonu Ventures Limited
               </p>
               <p className="mt-2 text-sm text-white/65">
                 Building relationships. Delivering solutions.

@@ -19,17 +19,17 @@ const dancingScript = Dancing_Script({
 
 export const metadata: Metadata = {
   title: {
-    default: "Ojochononu Ventures Limited",
-    template: "%s | Ojochononu Ventures Limited",
+    default: "Ojochonu Ventures Limited",
+    template: "%s | Ojochonu Ventures Limited",
   },
   description:
-    "Ojochononu Ventures Limited delivers dependable solutions in building construction, building materials and scaffolding, estate management, fumigation, interior and exterior decoration, farming, import and export, and general supply.",
-  applicationName: "Ojochononu Ventures Limited",
+    "Ojochonu Ventures Limited delivers dependable solutions in building construction, building materials and scaffolding, estate management, fumigation, interior and exterior decoration, farming, import and export, and general supply.",
+  applicationName: "Ojochonu Ventures Limited",
   openGraph: {
-    title: "Ojochononu Ventures Limited",
+    title: "Ojochonu Ventures Limited",
     description:
       "Building the future, one strong foundation at a time. Construction, property, supply and trading solutions.",
-    siteName: "Ojochononu Ventures Limited",
+    siteName: "Ojochonu Ventures Limited",
     type: "website",
   },
 };
