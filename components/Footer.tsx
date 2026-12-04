@@ -87,7 +87,7 @@ export default function Footer() {
           <StaggerItem>
             <Link href="#home" className="inline-flex items-center">
               <img
-                src="/images/logo.png"
+                src="/images/logo-gold.png"
                 alt="Ojochonu Ventures Limited"
                 className="h-14 w-auto max-w-[210px] object-contain"
               />

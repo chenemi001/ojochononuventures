@@ -77,7 +77,7 @@ export default function Navbar() {
             aria-label="Ojochonu Ventures home"
           >
             <img
-              src="/images/logo.png"
+              src="/images/logo-gold.png"
               alt="Ojochonu Ventures Ltd."
               className="h-[54px] w-auto max-w-[190px] object-contain"
             />
